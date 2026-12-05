@@ -279,6 +279,9 @@
   .gap-10 {
     gap: calc(var(--spacing) * 10);
   }
+  .gap-25 {
+    gap: calc(var(--spacing) * 25);
+  }
   .overflow-auto {
     overflow: auto;
   }
@@ -344,6 +347,7 @@
   .bg-green-100 {
     background-color: var(--color-green-100);
   }
+ 
   .bg-white {
     background-color: var(--color-white);
   }
@@ -545,6 +549,11 @@
   }
   @media (width >= 48rem) {
     .md\:flex-row {
+      flex-direction: row;
+    }
+  }
+  @media (width >= 64rem) {
+    .lg\:flex-row {
       flex-direction: row;
     }
   }
