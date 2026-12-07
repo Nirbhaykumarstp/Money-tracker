@@ -12,25 +12,32 @@
     <header class="w-full px-3 py-3">
         <nav>
             <ul>
-                <li>
-                    <h1 class="text-3xl">MyKha₹cha</h1>
+                <li class="flex align-middle text-center gap-3">
+                    <h1 class="text-3xl md:text-light lg:text-bold">MyKha₹cha</h1>
+                    <div><img src="./navLogo/Gemini_Generated_Image_ovdhx2ovdhx2ovdh.png" alt="logo" height="60px" width="60px"></div>
                 </li>
-                <hr>
+                
                 <li class="text-2xl">Manage your daily Transactions</li>
             </ul>
         </nav>
     </header>
-    <main class="flex flex-col md:flex-col lg:flex-row gap-25">
-        <section class="flex justify-center align-middle max-w-1/2 px-3 py-3 md:max-w-full lg:w-full">
-            <div class="px-3 py-3 bg-gray-800 border w-full rounded-2xl md:w-1/2">
-                <h3 class="text-2xl text-white">Har kharcha ka hisaab, ek jagah <i data-lucide="hand-coins"></i></h3>
+    <main class="flex flex-col md:flex-col lg:flex-row gap-25 justify-center">
+        <section class="flex justify-center  align-middle w-1/2 px-3 py-3 md:max-w-full lg:w-full">
+            <div class="px-3 py-3 bg-green-100 border w-full rounded-2xl md:min-w-full lg:text-center">
+                <h3 class="text-3xl ">Har kharcha ka hisaab, ek jagah </h3>
                 <br>
-                <h1 class="text-4xl text-bold text-white">Every rupee has a story. Track yours !</h1>
+                <h1 class="text-2xl text-bold lg:font-light ">Every rupee has a story. Track yours !</h1>
                 <br>
-                <h4 class="text-xl text-bold text-white">Spend with a plan, not a guess</h4>
+                <h4 class="text-5xl text-bold lg: font-bold font-serif">Spend with a plan, not a guess</h4>
+                <br>
+                <p class=" text-xl none lg:text-3xl font-bold leading-0.5 ">Add an expense in seconds, pick a category,  </p>
+                <br>
+                <p class=" text-xl lg:text-3xl font-bold leading-0.5 ">and see your spending add up in one clean dashboard.</p>
+                <br>
+                <p class=" text-xl lg:text-3xl font-bold leading-0.5 ">Whether it's a chai at the corner stall or the monthly rent, every kharcha counts.</p>
             </div>
         </section>
-        <section class="flex flex-col lg:w-full">
+        <section class="flex flex-col  bg-gray-50 lg:w-full px-3 py-3 shadow-2xl">
             <div class="flex flex-row gap-3 text-2xl justify-center p-6 w-full md:w-full lg:w-full">
                 <div class="border rounded-xl px-1 py-1 w-full flex justify-center md:w-1/2 lg:w-full">
                     <button class="text-xl font-bold border rounded-xl px-2 py-2 w-full cursor-pointer" id="signup-btn" onClick="openSignUp()">Create
@@ -43,7 +50,7 @@
             <div  style="display: flex; min-height: 100vh;" class="flex-col justify-center align-middle p-5 gap-3" id="signUp">
                 <div class="px-3">
                     <h1 class="text-3xl text-bold">Create Your account</h1>
-                    <p class="text-xl">Start the journey of jounalisisng</p>
+                    <p class="text-xl">Start the journey of Journalising</p>
                 </div>
 
                 <form action="" class="flex flex-col justify-center px-3 gap-3">
@@ -77,6 +84,7 @@
                     <h1 class="text-3xl text-bold">SignIn to myKha₹cha</h1>
                     <p class="text-xl">Enter your credential to continue to your dashboard</p> 
                 </div>
+                <br>
                 <form action="" class="flex flex-col justify-center px-3 gap-3">
                     <div class="flex flex-col gap-1">
                         <label for="email" class="text-xl">Email</label>
