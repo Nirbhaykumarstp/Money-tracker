@@ -21,8 +21,8 @@
             </ul>
         </nav>
     </header>
-    <main class="flex flex-col md:flex-col lg:flex-row gap-25 justify-center">
-        <section class="flex justify-center  align-middle w-1/2 px-3 py-3 md:max-w-full lg:w-full">
+    <main class="flex flex-col md:flex-col lg:flex-row gap-10 justify-center">
+        <section class="flex justify-center  align-middle sm:w-1/2 px-3 py-3 md:max-w-full lg:max-w-full">
             <div class="px-3 py-3 bg-green-100 border w-full rounded-2xl md:min-w-full lg:text-center">
                 <h3 class="text-3xl ">Har kharcha ka hisaab, ek jagah </h3>
                 <br>
@@ -53,29 +53,29 @@
                     <p class="text-xl">Start the journey of Journalising</p>
                 </div>
 
-                <form action="" class="flex flex-col justify-center px-3 gap-3">
+                <form action="dashboard.html" class="flex flex-col justify-center px-3 gap-3">
                     <div class="flex flex-col gap-1">
                         <label for="fullname" class="text-xl">Full name</label>
-                        <input type="text" placeholder="Enter your full name"
+                        <input type="text" placeholder="Enter your full name" required
                                 class="w-full px-2 py-2 border rounded-xl">
                     </div>
                     <div class="flex flex-col gap-1">
                         <label for="email" class="text-xl">Email</label>
-                        <span><span></span><input type="email" placeholder="Enter your email"
+                        <span><span></span><input type="email" placeholder="Enter your email" required
                                 class="w-full px-2 py-2 border rounded-xl"></span>
                     </div>
                     <div class="flex flex-col gap-1">
                         <label for="pass" class="text-xl">Set password</label>
-                        <span><span></span><input type="password" placeholder="Enter your password" id="pass"
+                        <span><span></span><input type="password" placeholder="Enter your password" id="pass" required
                                 class="w-full px-2 py-2 border rounded-xl"></span>
                     </div>
                     <p>use at least 12 character with numbers and symbols.</p>
                     <div class="flex flex-col gap-1">
                         <label for="checkpass" class="text-xl">Check password</label>
-                        <span><span></span><input type="password" placeholder="Reenter your password"
+                        <span><span></span><input type="password" placeholder="Reenter your password" required
                                 class="w-full px-2 py-2 border rounded-xl"></span>
                     </div>
-                    <button class="font-bold text-xl border-2 rounded-xl px-1 py-1 bg-gray-800 text-white w-full md:w-1/2 cursor-pointer"><span></span>Create account</button>
+                    <button class="font-bold text-xl border-2 rounded-xl px-1 py-1 bg-green-100  w-full md:w-1/2 cursor-pointer"><span></span>Create account</button>
                     <p class="text-center">Already have an account ?<a onclick="openSignIN()" class="cursor-pointer">Sign in</a></p>
                 </form>
             </div>
@@ -85,14 +85,14 @@
                     <p class="text-xl">Enter your credential to continue to your dashboard</p> 
                 </div>
                 <br>
-                <form action="" class="flex flex-col justify-center px-3 gap-3">
+                <form action="dashboard.html" class="flex flex-col justify-center px-3 gap-3">
                     <div class="flex flex-col gap-1">
                         <label for="email" class="text-xl">Email</label>
-                        <span><span></span><input type="email" placeholder="Enter your email" class="w-full px-2 py-2 border rounded-xl"></span>
+                        <span><span></span><input type="email" placeholder="Enter your email" class="w-full px-2 py-2 border rounded-xl" required></span>
                     </div>
                     <div class="flex flex-col gap-1">
                         <label for="pass">Password</label>
-                        <span><input type="password" placeholder="Enter your password" class="w-full px-2 py-2 border rounded-xl"></span>
+                        <span><input type="password" placeholder="Enter your password" class="w-full px-2 py-2 border rounded-xl" required></span>
                     </div>
                     <div class="flex justify-between">
                         <label for="remember">Rememeber me
@@ -100,7 +100,7 @@
                         </label>
                         <a href="">Forgot password?</a>
                     </div>
-                    <button class="font-bold text-xl border-2 rounded-xl px-1 py-1 bg-gray-800 text-white w-full md:w-1/2 cursor-pointer" ><span></span>SignIn</button>
+                    <button class="font-bold text-xl border-2 rounded-xl px-1 py-1 bg-green-100  w-full md:w-1/2 cursor-pointer" ><span></span>SignIn</button>
                     <p class="text-center">New to myKha₹cha ? <a onclick="openSignUp()" class="cursor-pointer">signup</a></p>
                 </form>
             </div>
