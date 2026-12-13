@@ -1,6 +1,6 @@
 function render()
 {   
-    transactions=JSON.parse(localStorage.getItem('transactions'))
+    transactions=JSON.parse(localStorage.getItem('transactions'))||[]
     const income=transactions.filter(t => t.type==="income")
     const expense=transactions.filter(t => t.type==="expense")
     const sum=list=>list.reduce((s,t)=>s+t.amount,0)
